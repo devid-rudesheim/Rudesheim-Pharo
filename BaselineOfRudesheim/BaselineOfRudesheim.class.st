@@ -74,6 +74,12 @@ BaselineOfRudesheim >> baseline: spec [
 					spec
 						repository:	'github://devid-rudesheim/HTTP-Rudesheim-Pharo:develop'.
 				];
+				baseline:	'RudesheimObjectiveC'
+				with:
+				[
+					spec
+						repository:	'github://devid-rudesheim/Objective-C-Rudesheim-Pharo:develop'.
+				];
 				project:	'RudesheimKernelTests'
 				copyFrom:	'RudesheimKernel'
 				with:
@@ -144,6 +150,13 @@ BaselineOfRudesheim >> baseline: spec [
 					spec
 						loads:	#( 'tests' ).
 				];
+				project:	'RudesheimObjectiveCTests'
+				copyFrom:	'RudesheimObjectiveC'
+				with:
+				[
+					spec
+						loads:	#( 'tests' ).
+				];
 				group:	#core
 				with:
 				#(
@@ -157,6 +170,7 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimGeneticAlgorithm'
 					'RudesheimPipe'
 					'RudesheimHTTP'
+					'RudesheimObjectiveC'
 				);
 				group:	#tests
 				with:
@@ -171,6 +185,7 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimGeneticAlgorithmTests'
 					'RudesheimPipeTests'
 					'RudesheimHTTPTests'
+					'RudesheimObjectiveCTests'
 				);
 				group:	#default
 				with:	#( #core ).
