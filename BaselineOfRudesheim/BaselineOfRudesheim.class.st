@@ -80,6 +80,12 @@ BaselineOfRudesheim >> baseline: spec [
 					spec
 						repository:	'github://devid-rudesheim/MobileLab-Rudesheim-Pharo:develop'.
 				];
+				baseline:	'RudesheimObjectiveC'
+				with:
+				[
+					spec
+						repository:	'github://devid-rudesheim/Objective-C-Rudesheim-Pharo:develop'.
+				];
 				project:	'RudesheimKernelTests'
 				copyFrom:	'RudesheimKernel'
 				with:
@@ -157,6 +163,13 @@ BaselineOfRudesheim >> baseline: spec [
 					spec
 						loads:	#( 'tests' ).
 				];
+				project:	'RudesheimObjectiveCTests'
+				copyFrom:	'RudesheimObjectiveC'
+				with:
+				[
+					spec
+						loads:	#( 'tests' ).
+				];
 				group:	#core
 				with:
 				#(
@@ -171,6 +184,7 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimPipe'
 					'RudesheimHTTP'
 					'RudesheimMobileLab'
+					'RudesheimObjectiveC'
 				);
 				group:	#tests
 				with:
@@ -186,6 +200,7 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimPipeTests'
 					'RudesheimHTTPTests'
 					'RudesheimMobileLabTests'
+					'RudesheimObjectiveCTests'
 				);
 				group:	#default
 				with:	#( #core ).
