@@ -86,6 +86,12 @@ BaselineOfRudesheim >> baseline: spec [
 					spec
 						repository:	'github://devid-rudesheim/Objective-C-Rudesheim-Pharo:develop'.
 				];
+				baseline:	'RudesheimTouchBar'
+				with:
+				[
+					spec
+						repository:	'github://devid-rudesheim/TouchBar-Rudesheim-Pharo:develop'.
+				];
 				project:	'RudesheimKernelTests'
 				copyFrom:	'RudesheimKernel'
 				with:
@@ -170,6 +176,13 @@ BaselineOfRudesheim >> baseline: spec [
 					spec
 						loads:	#( 'tests' ).
 				];
+				project:	'RudesheimTouchBarTests'
+				copyFrom:	'RudesheimTouchBar'
+				with:
+				[
+					spec
+						loads:	#( 'tests' ).
+				];
 				group:	#core
 				with:
 				#(
@@ -185,6 +198,7 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimHTTP'
 					'RudesheimMobileLab'
 					'RudesheimObjectiveC'
+					'RudesheimTouchBar'
 				);
 				group:	#tests
 				with:
@@ -201,6 +215,7 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimHTTPTests'
 					'RudesheimMobileLabTests'
 					'RudesheimObjectiveCTests'
+					'RudesheimTouchBarTests'
 				);
 				group:	#default
 				with:	#( #core ).

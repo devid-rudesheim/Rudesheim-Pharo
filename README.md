@@ -1,7 +1,7 @@
 # Rudesheim-Pharo
 
 Thin aggregator baseline for the published `*-Rudesheim-Pharo` repositories. It contains only
-`BaselineOfRudesheim` and loads no code of its own — it exists so that all twelve split repositories
+`BaselineOfRudesheim` and loads no code of its own — it exists so that all thirteen split repositories
 can be loaded together with a single Metacello baseline, and so that mutual compatibility across
 repositories can be checked before promoting any of them from `develop` to `main`.
 
@@ -19,14 +19,15 @@ Aggregated repositories:
 - [HTTP-Rudesheim-Pharo](https://github.com/devid-rudesheim/HTTP-Rudesheim-Pharo)
 - [MobileLab-Rudesheim-Pharo](https://github.com/devid-rudesheim/MobileLab-Rudesheim-Pharo)
 - [Objective-C-Rudesheim-Pharo](https://github.com/devid-rudesheim/Objective-C-Rudesheim-Pharo)
+- [TouchBar-Rudesheim-Pharo](https://github.com/devid-rudesheim/TouchBar-Rudesheim-Pharo)
 
 ## Branches
 
-- `main` — pins all twelve repositories at their own `main` branch. Represents the last promoted,
+- `main` — pins all thirteen repositories at their own `main` branch. Represents the last promoted,
   stable combination.
-- `develop` — pins all twelve repositories at their own `develop` branch. Moves continuously as any
+- `develop` — pins all thirteen repositories at their own `develop` branch. Moves continuously as any
   repository's `develop` advances; used to check cross-repository compatibility before promoting a
-  `develop` branch to `main` in any of the twelve repositories.
+  `develop` branch to `main` in any of the thirteen repositories.
 
 ## Usage
 
