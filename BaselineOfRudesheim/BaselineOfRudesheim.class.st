@@ -69,6 +69,21 @@ BaselineOfRudesheim >> baseline: spec [
 				[
 					spec repository: 'github://devid-rudesheim/MobileLab-Rudesheim-Pharo:main'.
 				];
+				baseline:	'RudesheimObjectiveC'
+				with:
+				[
+					spec repository: 'github://devid-rudesheim/Objective-C-Rudesheim-Pharo:main'.
+				];
+				baseline:	'RudesheimTouchBar'
+				with:
+				[
+					spec repository: 'github://devid-rudesheim/TouchBar-Rudesheim-Pharo:main'.
+				];
+				baseline:	'RudesheimOpenGL'
+				with:
+				[
+					spec repository: 'github://devid-rudesheim/OpenGL-Rudesheim-Pharo:main'.
+				];
 
 				project:	'RudesheimKernelTests'       copyFrom: 'RudesheimKernel'       with: [ spec loads: #('tests') ];
 				project:	'RudesheimUtilityTests'      copyFrom: 'RudesheimUtility'      with: [ spec loads: #('tests') ];
@@ -81,6 +96,9 @@ BaselineOfRudesheim >> baseline: spec [
 				project:	'RudesheimPipeTests'         copyFrom: 'RudesheimPipe'         with: [ spec loads: #('tests') ];
 				project:	'RudesheimHTTPTests'         copyFrom: 'RudesheimHTTP'         with: [ spec loads: #('tests') ];
 				project:	'RudesheimMobileLabTests'    copyFrom: 'RudesheimMobileLab'    with: [ spec loads: #('tests') ];
+				project:	'RudesheimObjectiveCTests'    copyFrom: 'RudesheimObjectiveC'    with: [ spec loads: #('tests') ];
+				project:	'RudesheimTouchBarTests'    copyFrom: 'RudesheimTouchBar'    with: [ spec loads: #('tests') ];
+				project:	'RudesheimOpenGLTests'    copyFrom: 'RudesheimOpenGL'    with: [ spec loads: #('tests') ];
 
 				group:	#core
 				with:
@@ -88,7 +106,8 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimKernel' 'RudesheimUtility' 'RudesheimTableQuery'
 					'RudesheimTooling' 'RudesheimOpenCL' 'RudesheimMachineLearning'
 					'RudesheimNeuralNetwork' 'RudesheimGeneticAlgorithm' 'RudesheimPipe'
-					'RudesheimHTTP' 'RudesheimMobileLab'
+					'RudesheimHTTP' 'RudesheimMobileLab' 'RudesheimObjectiveC'
+					'RudesheimTouchBar' 'RudesheimOpenGL'
 				);
 				group:	#tests
 				with:
@@ -96,7 +115,8 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimKernelTests' 'RudesheimUtilityTests' 'RudesheimTableQueryTests'
 					'RudesheimToolingTests' 'RudesheimOpenCLTests' 'RudesheimMachineLearningTests'
 					'RudesheimNeuralNetworkTests' 'RudesheimGeneticAlgorithmTests' 'RudesheimPipeTests'
-					'RudesheimHTTPTests' 'RudesheimMobileLabTests'
+					'RudesheimHTTPTests' 'RudesheimMobileLabTests' 'RudesheimObjectiveCTests'
+					'RudesheimTouchBarTests' 'RudesheimOpenGLTests'
 				);
 				group:	#default
 				with:	#(#core).
