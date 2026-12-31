@@ -92,6 +92,12 @@ BaselineOfRudesheim >> baseline: spec [
 					spec
 						repository:	'github://devid-rudesheim/TouchBar-Rudesheim-Pharo:develop'.
 				];
+				baseline:	'RudesheimOpenGL'
+				with:
+				[
+					spec
+						repository:	'github://devid-rudesheim/OpenGL-Rudesheim-Pharo:develop'.
+				];
 				project:	'RudesheimKernelTests'
 				copyFrom:	'RudesheimKernel'
 				with:
@@ -183,6 +189,13 @@ BaselineOfRudesheim >> baseline: spec [
 					spec
 						loads:	#( 'tests' ).
 				];
+				project:	'RudesheimOpenGLTests'
+				copyFrom:	'RudesheimOpenGL'
+				with:
+				[
+					spec
+						loads:	#( 'tests' ).
+				];
 				group:	#core
 				with:
 				#(
@@ -199,6 +212,7 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimMobileLab'
 					'RudesheimObjectiveC'
 					'RudesheimTouchBar'
+					'RudesheimOpenGL'
 				);
 				group:	#tests
 				with:
@@ -216,6 +230,7 @@ BaselineOfRudesheim >> baseline: spec [
 					'RudesheimMobileLabTests'
 					'RudesheimObjectiveCTests'
 					'RudesheimTouchBarTests'
+					'RudesheimOpenGLTests'
 				);
 				group:	#default
 				with:	#( #core ).
